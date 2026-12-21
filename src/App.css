@@ -108,6 +108,7 @@ body {
   font-size: 35px;
   text-align: center;
   margin-bottom: 40px;
+  color:cornsilk
 }
 
 /* About */
@@ -204,7 +205,7 @@ body {
 
 .contact p {
   margin: 20px;
-  color: #ccc;
+  color: #d50dcf;
 }
 
 .contact p a {

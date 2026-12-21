@@ -59,7 +59,7 @@ function App() {
         </p>
 
       </section>
-      //Skills Section
+ 
       <section id="skills" className="skills">
 
         <h2 className="heading">My Skills</h2>
